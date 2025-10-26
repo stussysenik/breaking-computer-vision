@@ -1,0 +1,2 @@
+- heuristic rules
+- dynamic domain
