@@ -1,7 +1,10 @@
 # General command format
 ```yt-dlp -F URL``` note: remember to wrap the URL in double quotes
 
-# LOG
+# Videos to download:
+path: ```/Users/s3nik/Desktop/dev playground/breaking-computer-vision/10-26-2025/PRD/task-1/video-list.txt```
+
+# EXAMPLE LOG using the command:
 
 s3nik@seniks-Mac-Studio breaking-computer-vision % yt-dlp -F "https://www.youtube.com/watch?v=rMK_xUY7CJk" 
 [youtube] Extracting URL: https://www.youtube.com/watch?v=rMK_xUY7CJk
@@ -23,7 +26,7 @@ sb2 mhtml 80x45        0 │                   mhtml │ images                 
 sb1 mhtml 160x90       0 │                   mhtml │ images                          storyboard
 sb0 mhtml 320x180      0 │                   mhtml │ images                          storyboard
 233 mp4   audio only     │                   m3u8  │ audio only           unknown    [en] Untested, Default, low
-234 mp4   audio only     │                   m3u8  │ audio only           unknown    [en] Untested, Default, high
+234 mp4   audio only     │                   m3u8  │ audio only           unknown    [en] Untested, Default, high => annotation: download audio
 602 mp4   256x144     15 │ ~  3.48MiB    90k m3u8  │ vp09.00.10.08    90k video only Untested
 269 mp4   256x144     30 │ ~  6.32MiB   163k m3u8  │ avc1.4D400C     163k video only Untested
 603 mp4   256x144     30 │ ~  5.99MiB   155k m3u8  │ vp09.00.11.08   155k video only Untested
@@ -35,7 +38,22 @@ sb0 mhtml 320x180      0 │                   mhtml │ images                 
 606 mp4   854x480     30 │ ~ 32.99MiB   851k m3u8  │ vp09.00.30.08   851k video only Untested
 232 mp4   1280x720    30 │ ~ 77.64MiB  2004k m3u8  │ avc1.64001F    2004k video only Untested
 609 mp4   1280x720    30 │ ~ 59.24MiB  1529k m3u8  │ vp09.00.31.08  1529k video only Untested
-270 mp4   1920x1080   30 │ ~138.84MiB  3583k m3u8  │ avc1.640028    3583k video only Untested
+270 mp4   1920x1080   30 │ ~138.84MiB  3583k m3u8  │ avc1.640028    3583k video only Untested => annotation: download 1920x1080 video
 614 mp4   1920x1080   30 │ ~103.04MiB  2660k m3u8  │ vp09.00.40.08  2660k video only Untested
 620 mp4   2560x1440   30 │ ~326.72MiB  8433k m3u8  │ vp09.00.50.08  8433k video only Untested
 625 mp4   3840x2160   30 │ ~635.16MiB 16394k m3u8  │ vp09.00.50.08 16394k video only Untested
+
+# Directions:
+- download highest FPS available (the higher the better), ex. between 24 fps, 30 fps, 50 fps, 60 fps, 120 fps prioritize the highest one
+- the lowest acceptable FPS is 24 fps but remember that your conditional logic should always optimize for the highest FPS!
+- codec: prioritize H.264/avc1.640028 codec over VP9
+- prioritize 1920x1080 resolution any other lower resolution
+- only last resort is 480p, in the event of "having a download vs not having a download at all"
+
+# Target file path:
+- target download file path: ```/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset```
+
+# Organization/structure:
+- each instance in the dataset is made out of a video + audio
+- i want you to structure it in the ex. /video dataset/video1 and /video dataset/video2, where each /videoN folder (note: N represent the appending number like 1, 2, 3, etc.) will consist of the video file and audio file
+- essentially for each full video entity you're creating its dedicated children's folder that's all!
