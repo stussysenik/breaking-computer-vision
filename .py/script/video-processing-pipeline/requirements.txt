@@ -1,0 +1,22 @@
+# Video Processing Pipeline Dependencies
+# For computer vision preprocessing of breakdancing videos
+
+# Core video processing
+opencv-python>=4.5.0
+scenedetect>=0.6.0
+ffmpeg-python>=0.2.0
+
+# Audio processing and beat tracking
+librosa>=0.9.0
+soundfile>=0.12.0
+
+# Data handling and analysis
+pandas>=2.0.0
+numpy<2.0.0
+
+# Progress tracking and utilities
+tqdm>=4.60.0
+colorama>=0.4.0
+
+# Logging and configuration
+pyyaml>=6.0

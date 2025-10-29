@@ -1,0 +1,68 @@
+# Video Processing Pipeline Configuration
+# Parameters for scene detection, audio processing, and beat tracking
+
+# Audio Processing
+audio:
+  sample_rate: 22050  # Standard sample rate for audio analysis
+  channels: 1         # Mono audio for consistent beat tracking
+  format: "wav"       # Output format for extracted audio
+
+# Scene Detection (PySceneDetect AdaptiveDetector)
+scene_detection:
+  adaptive_threshold: 3.0      # Sensitivity threshold for scene changes
+  min_content_val: 15.0       # Minimum content value for detection
+  min_scene_len: 2.0          # Minimum scene length in seconds
+  detector_type: "adaptive"   # Use AdaptiveDetector for variable motion
+
+# Beat Tracking (librosa)
+beat_tracking:
+  start_bpm: 100.0            # Initial BPM estimate for hip-hop music
+  tightness: 100.0            # How strictly to follow tempo
+  trim: false                 # Don't trim silence from beginning
+  units: "frames"             # Synchronize with video frames
+
+# Video Processing
+video:
+  supported_formats:
+    - ".mp4"
+    - ".avi"
+    - ".mov"
+    - ".mkv"
+    - ".flv"
+    - ".webm"
+
+  # Segment naming convention
+  segment_naming: "scene-{scene_num:03d}_start-{start:.1f}_end-{end:.1f}.mp4"
+
+# Output Structure
+output:
+  create_subdirs:
+    - "segments"    # Video segment files
+    - "audio"       # Extracted audio files
+    - "analysis"    # JSON metadata and rhythm timelines
+
+# Logging and Progress
+logging:
+  level: "INFO"
+  save_logs: true
+  create_summary: true
+  progress_tracking: true
+
+# Performance and Resource Management
+performance:
+  max_memory_usage: "2GB"      # Maximum memory per video
+  parallel_processing: false   # Disabled for stability
+  chunk_size: 30               # Audio processing chunk size in seconds
+
+# Error Handling
+error_handling:
+  max_retries: 2               # Maximum retry attempts per operation
+  retry_delay: 1.0             # Delay between retries in seconds
+  continue_on_error: true      # Continue processing other videos on failure
+
+# Quality Control
+quality_control:
+  min_scene_duration: 1.0      # Minimum scene duration in seconds
+  max_scene_duration: 300.0    # Maximum scene duration in seconds
+  validate_audio: true         # Validate extracted audio integrity
+  validate_segments: true      # Validate created video segments

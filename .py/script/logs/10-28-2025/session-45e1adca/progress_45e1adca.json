@@ -1,0 +1,33 @@
+{
+  "started_at": 1761661910.816702,
+  "completed_at": null,
+  "total_videos": 128,
+  "processed_videos": [
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-1/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop.mp4",
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-1/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop_video.mp4",
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-10/ILL-ABILITIES Crew.mp4",
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-10/ILL-ABILITIES Crew_video.mp4",
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-11/ILL ABILITIES vs BLACK MARKET \u2742 BLOCK PARTY 1_4 FINAL.mp4",
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-11/ILL ABILITIES vs BLACK MARKET \u2742 BLOCK PARTY 1_4 FINAL_video.mp4",
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-12/Sweet  vs Amir _ Exibition Battle _ Dancing For Love Vol.8.mp4",
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-12/Sweet  vs Amir _ Exibition Battle _ Dancing For Love Vol.8_video.mp4",
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-13/Fleau vs Lil Jam _ 8-4 _ The Last Samurai _ Hustle & Freeze Vol.12.mp4",
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-13/Fleau vs Lil Jam _ 8-4 _ The Last Samurai _ Hustle & Freeze Vol.12_video.mp4",
+    "/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-15/Unlucky vs Hustle & Freeze _ Top4 _ 4v4 B-Boy _ RF Jam 2016 _ RPProductions.mp4"
+  ],
+  "failed_videos": [],
+  "current_step": "processing",
+  "metadata": {},
+  "processing_times": [
+    1761661398.7644062,
+    1761661923.1639826,
+    1761661932.6826687,
+    1761661710.820626,
+    1761661784.466323,
+    1761661671.4221232,
+    1761661753.8005524,
+    1761662266.169929,
+    1761662278.339019,
+    1761661932.036679
+  ]
+}

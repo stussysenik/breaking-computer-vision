@@ -1,0 +1,12 @@
+timestamp,video_path,status,scenes_detected,beats_extracted,processing_time_seconds,error
+1761661976.8464582,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-1/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop.mp4,success,34,1258,1761661341.209498,
+1761662034.4004438,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-1/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop_video.mp4,success,34,1258,1761661398.7644062,
+1761662046.5803761,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-10/ILL-ABILITIES Crew.mp4,success,24,124,1761661923.1639826,
+1761662056.1020212,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-10/ILL-ABILITIES Crew_video.mp4,success,24,124,1761661932.6826687,
+1761662129.64141,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-11/ILL ABILITIES vs BLACK MARKET ❂ BLOCK PARTY 1_4 FINAL.mp4,success,2,776,1761661710.820626,
+1761662203.287391,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-11/ILL ABILITIES vs BLACK MARKET ❂ BLOCK PARTY 1_4 FINAL_video.mp4,success,2,776,1761661784.466323,
+1761662292.988947,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-12/Sweet  vs Amir _ Exibition Battle _ Dancing For Love Vol.8.mp4,success,2,1925,1761661671.4221232,
+1761662375.358042,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-12/Sweet  vs Amir _ Exibition Battle _ Dancing For Love Vol.8_video.mp4,success,2,1925,1761661753.8005524,
+1761662389.0110772,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-13/Fleau vs Lil Jam _ 8-4 _ The Last Samurai _ Hustle & Freeze Vol.12.mp4,success,14,166,1761662266.169929,
+1761662401.1813471,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-13/Fleau vs Lil Jam _ 8-4 _ The Last Samurai _ Hustle & Freeze Vol.12_video.mp4,success,14,166,1761662278.339019,
+1761662500.3071449,/Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos/video-15/Unlucky vs Hustle & Freeze _ Top4 _ 4v4 B-Boy _ RF Jam 2016 _ RPProductions.mp4,success,125,1062,1761661932.036679,

@@ -1,0 +1,11 @@
+2025-10-28 16:37:20,267 - pipeline_core - INFO - Initialized pipeline session 2a341ffc
+2025-10-28 16:37:20,660 - pipeline_core - INFO - Discovered 128 video files (filtered 0 hidden files)
+2025-10-28 16:37:20,660 - pipeline_core - INFO - Starting video processing pipeline
+2025-10-28 16:37:20,660 - pipeline_core - INFO - Source: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/videos
+2025-10-28 16:37:20,660 - pipeline_core - INFO - Target: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments
+2025-10-28 16:37:20,660 - pipeline_core - INFO - Videos to process: 128
+2025-10-28 16:37:20,695 - pipeline_core - INFO - Processing: Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop.mp4
+2025-10-28 16:37:21,674 - pipeline_core - INFO - Standardized audio to: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop/audio/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop_audio_audio_22k_mono.wav
+2025-10-28 16:37:21,674 - pipeline_core - INFO - Using existing audio file: Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop_audio.mp3
+2025-10-28 16:37:21,742 - pipeline_core - INFO - Detecting scenes in Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop_video.mp4
+2025-10-28 16:37:21,742 - pyscenedetect - INFO - Detecting scenes...
