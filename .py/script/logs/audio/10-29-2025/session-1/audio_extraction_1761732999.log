@@ -1,0 +1,5 @@
+2025-10-29 11:16:39,376 - INFO - Directory structure validated for video-1
+2025-10-29 11:16:39,377 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-1/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop/audio/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop_audio_audio_22k_mono.wav
+2025-10-29 11:16:39,400 - INFO - Loaded 34 segment analysis files
+2025-10-29 11:16:39,400 - INFO - Extracted 34 scene timestamps
+2025-10-29 11:16:39,417 - INFO - Completed video-1: 34/34 segments processed

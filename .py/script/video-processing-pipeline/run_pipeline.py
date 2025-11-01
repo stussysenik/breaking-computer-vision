@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import List, Dict, Any, Optional, Tuple
 import uuid
 import cv2
+import numpy as np
 from tqdm import tqdm
 
 from pipeline_core import (
@@ -417,7 +418,7 @@ def main():
         default="../logs",
         help="Directory for log files (default: ../logs)"
     )
-
+    
     args = parser.parse_args()
 
     # Convert to Path objects

@@ -77,7 +77,9 @@ def validate_project_structure():
         project_root / "videos",
         project_root / "segments",
         project_root / ".py" / "script",
-        project_root / ".py" / "logs"
+        project_root / ".py" / "logs",
+        project_root / ".py" / "logs" / "audio",
+        project_root / ".py" / "logs" / "video"
     ]
 
     for dir_path in required_dirs:

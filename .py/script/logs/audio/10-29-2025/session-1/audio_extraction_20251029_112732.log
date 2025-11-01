@@ -1,0 +1,273 @@
+2025-10-29 11:27:32,472 - INFO - Found 64 video directories to process
+2025-10-29 11:27:32,620 - INFO - Directory structure validated for video-1
+2025-10-29 11:27:32,622 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-1/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop/audio/Team Worldwide vs Jinjo Crew [Breaking 4vs4 - Top4] __ Stance x La Semaine Int. du HipHop_audio_audio_22k_mono.wav
+2025-10-29 11:27:32,637 - INFO - Loaded 34 segment analysis files
+2025-10-29 11:27:32,637 - INFO - Extracted 34 scene timestamps
+2025-10-29 11:27:32,652 - INFO - Completed video-1: 34/34 segments processed
+2025-10-29 11:27:32,654 - INFO - Directory structure validated for video-10
+2025-10-29 11:27:32,654 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-10/ILL-ABILITIES Crew/audio/ILL-ABILITIES Crew_audio_audio_22k_mono.wav
+2025-10-29 11:27:32,732 - INFO - Loaded 24 segment analysis files
+2025-10-29 11:27:32,732 - INFO - Extracted 24 scene timestamps
+2025-10-29 11:27:34,784 - INFO - Completed video-10: 24/24 segments processed
+2025-10-29 11:27:34,788 - INFO - Directory structure validated for video-11
+2025-10-29 11:27:34,789 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-11/ILL ABILITIES vs BLACK MARKET ❂ BLOCK PARTY 1_4 FINAL/audio/ILL ABILITIES vs BLACK MARKET ❂ BLOCK PARTY 1_4 FINAL_audio_audio_22k_mono.wav
+2025-10-29 11:27:34,877 - INFO - Loaded 2 segment analysis files
+2025-10-29 11:27:34,877 - INFO - Extracted 2 scene timestamps
+2025-10-29 11:27:35,114 - INFO - Completed video-11: 2/2 segments processed
+2025-10-29 11:27:35,120 - INFO - Directory structure validated for video-12
+2025-10-29 11:27:35,122 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-12/Sweet  vs Amir _ Exibition Battle _ Dancing For Love Vol.8/audio/Sweet  vs Amir _ Exibition Battle _ Dancing For Love Vol.8_audio_audio_22k_mono.wav
+2025-10-29 11:27:35,214 - INFO - Loaded 2 segment analysis files
+2025-10-29 11:27:35,214 - INFO - Extracted 2 scene timestamps
+2025-10-29 11:27:35,494 - INFO - Completed video-12: 2/2 segments processed
+2025-10-29 11:27:35,496 - INFO - Directory structure validated for video-13
+2025-10-29 11:27:35,497 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-13/Fleau vs Lil Jam _ 8-4 _ The Last Samurai _ Hustle & Freeze Vol.12/audio/Fleau vs Lil Jam _ 8-4 _ The Last Samurai _ Hustle & Freeze Vol.12_audio_audio_22k_mono.wav
+2025-10-29 11:27:35,580 - INFO - Loaded 14 segment analysis files
+2025-10-29 11:27:35,581 - INFO - Extracted 14 scene timestamps
+2025-10-29 11:27:36,653 - INFO - Completed video-13: 14/14 segments processed
+2025-10-29 11:27:36,658 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-14/Avalanche vs Haruto _ 8-4 _ 最後舞士 Bboy 1on1 _ Hustle & Freeze Vol.16 20th Anniversary/analysis
+2025-10-29 11:27:36,672 - INFO - Directory structure validated for video-15
+2025-10-29 11:27:36,675 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-15/Unlucky vs Hustle & Freeze _ Top4 _ 4v4 B-Boy _ RF Jam 2016 _ RPProductions/audio/Unlucky vs Hustle & Freeze _ Top4 _ 4v4 B-Boy _ RF Jam 2016 _ RPProductions_audio_audio_22k_mono.wav
+2025-10-29 11:27:37,112 - INFO - Loaded 125 segment analysis files
+2025-10-29 11:27:37,113 - INFO - Extracted 125 scene timestamps
+2025-10-29 11:27:46,455 - INFO - Completed video-15: 125/125 segments processed
+2025-10-29 11:27:46,460 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-16/Best rounds from LOCALS ONLY XV solo battles in PDVL SPOT - Moscow 2022/analysis
+2025-10-29 11:27:46,465 - INFO - Directory structure validated for video-17
+2025-10-29 11:27:46,467 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-17/LOCALS ONLY V by PDVL SPOT __ BEST ROUNDS Nov2020/audio/LOCALS ONLY V by PDVL SPOT __ BEST ROUNDS Nov2020_audio_audio_22k_mono.wav
+2025-10-29 11:27:46,558 - INFO - Loaded 2 segment analysis files
+2025-10-29 11:27:46,558 - INFO - Extracted 2 scene timestamps
+2025-10-29 11:27:46,843 - INFO - Completed video-17: 2/2 segments processed
+2025-10-29 11:27:46,848 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-18/CHINA NATIONAL TEAM vs GREEN PANDA _ EXHIBITION BATTLE IN PDVL SPOT/analysis
+2025-10-29 11:27:46,856 - INFO - Directory structure validated for video-19
+2025-10-29 11:27:46,856 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-19/BBIC invited Bboy Crews Bucheon, Korea _ YAK x JINJO CREW ft. Ruggeds Drifterz Gamblerz All Stars/audio/BBIC invited Bboy Crews Bucheon, Korea _ YAK x JINJO CREW ft. Ruggeds Drifterz Gamblerz All Stars_audio_audio_22k_mono.wav
+2025-10-29 11:27:47,300 - INFO - Loaded 92 segment analysis files
+2025-10-29 11:27:47,301 - INFO - Extracted 92 scene timestamps
+2025-10-29 11:27:54,072 - INFO - Completed video-19: 92/92 segments processed
+2025-10-29 11:27:54,076 - INFO - Directory structure validated for video-2
+2025-10-29 11:27:54,077 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-2/B-Girl Ami vs. B-Girl India _ Semifinal _ Red Bull BC One 2023 World Final Paris/audio/B-Girl Ami vs. B-Girl India _ Semifinal _ Red Bull BC One 2023 World Final Paris_audio_audio_22k_mono.wav
+2025-10-29 11:27:54,276 - INFO - Loaded 36 segment analysis files
+2025-10-29 11:27:54,276 - INFO - Extracted 36 scene timestamps
+2025-10-29 11:27:57,044 - INFO - Completed video-2: 36/36 segments processed
+2025-10-29 11:27:57,071 - INFO - Directory structure validated for video-20
+2025-10-29 11:27:57,072 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-20/-FINAL- ISSEI VS PHIL WIZARD _ BOTY X BBIC 2025/audio/-FINAL- ISSEI VS PHIL WIZARD _ BOTY X BBIC 2025_audio_audio_22k_mono.wav
+2025-10-29 11:28:05,695 - INFO - Loaded 1936 segment analysis files
+2025-10-29 11:28:05,701 - INFO - Extracted 1936 scene timestamps
+2025-10-29 11:30:29,587 - INFO - Completed video-20: 1936/1936 segments processed
+2025-10-29 11:30:29,592 - INFO - Directory structure validated for video-21
+2025-10-29 11:30:29,594 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-21/Kid Colombia vs Lil Kev (stance angle) __ RED BULL BC ONE WORLD FINALS MUMBAI __ Powermove Final/audio/Kid Colombia vs Lil Kev (stance angle) __ RED BULL BC ONE WORLD FINALS MUMBAI __ Powermove Final_audio_audio_22k_mono.wav
+2025-10-29 11:30:29,688 - INFO - Loaded 4 segment analysis files
+2025-10-29 11:30:29,689 - INFO - Extracted 4 scene timestamps
+2025-10-29 11:30:30,063 - INFO - Completed video-21: 4/4 segments processed
+2025-10-29 11:30:30,071 - INFO - Directory structure validated for video-22
+2025-10-29 11:30:30,073 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-22/IBE 2012 - All Battles All - Red Bull BC One All Stars Vs. Team France/audio/IBE 2012 - All Battles All - Red Bull BC One All Stars Vs. Team France_audio_audio_22k_mono.wav
+2025-10-29 11:30:30,459 - INFO - Loaded 75 segment analysis files
+2025-10-29 11:30:30,460 - INFO - Extracted 75 scene timestamps
+2025-10-29 11:30:36,412 - INFO - Completed video-22: 75/75 segments processed
+2025-10-29 11:30:36,421 - INFO - Directory structure validated for video-23
+2025-10-29 11:30:36,423 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-23/Amazing Moments at RED BULL BC ONE WORLD FINALS 2019 🏆 __ .stance/audio/Amazing Moments at RED BULL BC ONE WORLD FINALS 2019 🏆 __ .stance_audio_audio_22k_mono.wav
+2025-10-29 11:30:36,563 - INFO - Loaded 43 segment analysis files
+2025-10-29 11:30:36,564 - INFO - Extracted 43 scene timestamps
+2025-10-29 11:30:39,953 - INFO - Completed video-23: 43/43 segments processed
+2025-10-29 11:30:39,956 - INFO - Directory structure validated for video-24
+2025-10-29 11:30:39,957 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-24/B-Boy Mounir vs B-Boy Lilou _ Semifinal _ Red Bull BC One World Final 2013/audio/B-Boy Mounir vs B-Boy Lilou _ Semifinal _ Red Bull BC One World Final 2013_audio_audio_22k_mono.wav
+2025-10-29 11:30:40,180 - INFO - Loaded 49 segment analysis files
+2025-10-29 11:30:40,181 - INFO - Extracted 49 scene timestamps
+2025-10-29 11:30:43,867 - INFO - Completed video-24: 49/49 segments processed
+2025-10-29 11:30:43,872 - INFO - Directory structure validated for video-25
+2025-10-29 11:30:43,874 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-25/Hype Matchup Goes NEXT-LEVEL l Issin & Shigekix vs Data & Gravity l Red Bull Lords of the Floor 2024/audio/Hype Matchup Goes NEXT-LEVEL l Issin & Shigekix vs Data & Gravity l Red Bull Lords of the Floor 2024_audio_audio_22k_mono.wav
+2025-10-29 11:30:44,049 - INFO - Loaded 37 segment analysis files
+2025-10-29 11:30:44,050 - INFO - Extracted 37 scene timestamps
+2025-10-29 11:30:47,011 - INFO - Completed video-25: 37/37 segments processed
+2025-10-29 11:30:47,015 - INFO - Directory structure validated for video-26
+2025-10-29 11:30:47,016 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-26/B-Boy Haruto vs. B-Boy Nori _ Final _ Red Bull BC One Cypher Japan 2025/audio/B-Boy Haruto vs. B-Boy Nori _ Final _ Red Bull BC One Cypher Japan 2025_audio_audio_22k_mono.wav
+2025-10-29 11:30:47,168 - INFO - Loaded 25 segment analysis files
+2025-10-29 11:30:47,169 - INFO - Extracted 25 scene timestamps
+2025-10-29 11:30:49,182 - INFO - Completed video-26: 25/25 segments processed
+2025-10-29 11:30:49,188 - INFO - Directory structure validated for video-27
+2025-10-29 11:30:49,190 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-27/Massive Monkees vs Jinjo Crew _ R16 BBOY Battle 2012 _ YAK FILMS/audio/Massive Monkees vs Jinjo Crew _ R16 BBOY Battle 2012 _ YAK FILMS_audio_audio_22k_mono.wav
+2025-10-29 11:30:49,416 - INFO - Loaded 43 segment analysis files
+2025-10-29 11:30:49,417 - INFO - Extracted 43 scene timestamps
+2025-10-29 11:30:52,796 - INFO - Completed video-27: 43/43 segments processed
+2025-10-29 11:30:52,802 - INFO - Directory structure validated for video-28
+2025-10-29 11:30:52,804 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-28/Hype Moments at Red Bull BC One USA 2025 __ stance/audio/Hype Moments at Red Bull BC One USA 2025 __ stance_audio_audio_22k_mono.wav
+2025-10-29 11:30:52,929 - INFO - Loaded 13 segment analysis files
+2025-10-29 11:30:52,929 - INFO - Extracted 13 scene timestamps
+2025-10-29 11:30:54,031 - INFO - Completed video-28: 13/13 segments processed
+2025-10-29 11:30:54,036 - INFO - Directory structure validated for video-29
+2025-10-29 11:30:54,038 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-29/Kid Colombia vs Lil Kev (stance angle) __ RED BULL BC ONE WORLD FINALS MUMBAI __ Powermove Final/audio/Kid Colombia vs Lil Kev (stance angle) __ RED BULL BC ONE WORLD FINALS MUMBAI __ Powermove Final_audio_audio_22k_mono.wav
+2025-10-29 11:30:54,131 - INFO - Loaded 4 segment analysis files
+2025-10-29 11:30:54,132 - INFO - Extracted 4 scene timestamps
+2025-10-29 11:30:54,499 - INFO - Completed video-29: 4/4 segments processed
+2025-10-29 11:30:54,506 - INFO - Directory structure validated for video-3
+2025-10-29 11:30:54,507 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-3/TOP 10 Best Powermoves Sets of 2018/audio/TOP 10 Best Powermoves Sets of 2018_audio_audio_22k_mono.wav
+2025-10-29 11:30:54,601 - INFO - Loaded 5 segment analysis files
+2025-10-29 11:30:54,601 - INFO - Extracted 5 scene timestamps
+2025-10-29 11:30:55,072 - INFO - Completed video-3: 5/5 segments processed
+2025-10-29 11:30:55,076 - INFO - Directory structure validated for video-30
+2025-10-29 11:30:55,080 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-30/QUALIFIER POWERMOVE BATTLE _ WORLD POWERMOVES SERIES 2024/audio/QUALIFIER POWERMOVE BATTLE _ WORLD POWERMOVES SERIES 2024_audio_audio_22k_mono.wav
+2025-10-29 11:30:55,179 - INFO - Loaded 3 segment analysis files
+2025-10-29 11:30:55,179 - INFO - Extracted 3 scene timestamps
+2025-10-29 11:30:55,655 - INFO - Completed video-30: 3/3 segments processed
+2025-10-29 11:30:55,661 - INFO - Directory structure validated for video-31
+2025-10-29 11:30:55,662 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-31/Extreme Powermove Contest at BBIC 2023....WOW!/audio/Extreme Powermove Contest at BBIC 2023....WOW!_audio_audio_22k_mono.wav
+2025-10-29 11:30:55,761 - INFO - Loaded 5 segment analysis files
+2025-10-29 11:30:55,761 - INFO - Extracted 5 scene timestamps
+2025-10-29 11:30:56,246 - INFO - Completed video-31: 5/5 segments processed
+2025-10-29 11:30:56,252 - INFO - Directory structure validated for video-32
+2025-10-29 11:30:56,255 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-32/【FINAL】 TRU CRU vs JINJO │ FOUND NATION 23rd anniversary - FN JAM 2025 │ FEworks/audio/【FINAL】 TRU CRU vs JINJO │ FOUND NATION 23rd anniversary - FN JAM 2025 │ FEworks_audio_audio_22k_mono.wav
+2025-10-29 11:30:56,349 - INFO - Loaded 3 segment analysis files
+2025-10-29 11:30:56,349 - INFO - Extracted 3 scene timestamps
+2025-10-29 11:30:56,666 - INFO - Completed video-32: 3/3 segments processed
+2025-10-29 11:30:56,670 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-33/Battle Docious Vs Renegade Rockers - Semis - Vegas Break Kings - B-Boy Network/analysis
+2025-10-29 11:30:56,676 - INFO - Directory structure validated for video-34
+2025-10-29 11:30:56,677 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-34/Boricuas Vs Tah & Cito - All Styles Top 8 - MZK Worldwide Anniversary 2025 - BNC2/audio/Boricuas Vs Tah & Cito - All Styles Top 8 - MZK Worldwide Anniversary 2025 - BNC2_audio_audio_22k_mono.wav
+2025-10-29 11:30:56,832 - INFO - Loaded 23 segment analysis files
+2025-10-29 11:30:56,832 - INFO - Extracted 23 scene timestamps
+2025-10-29 11:30:58,657 - INFO - Completed video-34: 23/23 segments processed
+2025-10-29 11:30:58,664 - INFO - Directory structure validated for video-35
+2025-10-29 11:30:58,666 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-35/Hiro10 vs Grom I Semi Final 1vs1 Breaking I The Legits Blast 2025/audio/Hiro10 vs Grom I Semi Final 1vs1 Breaking I The Legits Blast 2025_audio_audio_22k_mono.wav
+2025-10-29 11:30:58,836 - INFO - Loaded 26 segment analysis files
+2025-10-29 11:30:58,836 - INFO - Extracted 26 scene timestamps
+2025-10-29 11:31:00,875 - INFO - Completed video-35: 26/26 segments processed
+2025-10-29 11:31:00,879 - INFO - Directory structure validated for video-36
+2025-10-29 11:31:00,881 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-36/The Legits Blast Winter Edition _ Rep Your Crew Final _ Red Bull Bc One Allstars vs Smack Front/audio/The Legits Blast Winter Edition _ Rep Your Crew Final _ Red Bull Bc One Allstars vs Smack Front_audio_audio_22k_mono.wav
+2025-10-29 11:31:00,974 - INFO - Loaded 3 segment analysis files
+2025-10-29 11:31:00,974 - INFO - Extracted 3 scene timestamps
+2025-10-29 11:31:01,307 - INFO - Completed video-36: 3/3 segments processed
+2025-10-29 11:31:01,311 - INFO - Directory structure validated for video-37
+2025-10-29 11:31:01,312 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-37/Outbreak Europe 2017 _ 2vs2 Finals _ Thesis & Ayumi vs Uzee Rock & Tip Top T/audio/Outbreak Europe 2017 _ 2vs2 Finals _ Thesis & Ayumi vs Uzee Rock & Tip Top T_audio_audio_22k_mono.wav
+2025-10-29 11:31:01,493 - INFO - Loaded 20 segment analysis files
+2025-10-29 11:31:01,494 - INFO - Extracted 20 scene timestamps
+2025-10-29 11:31:03,099 - INFO - Completed video-37: 20/20 segments processed
+2025-10-29 11:31:03,103 - INFO - Directory structure validated for video-38
+2025-10-29 11:31:03,105 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-38/Rep Your Country 2016 Finals _ Poland vs France/audio/Rep Your Country 2016 Finals _ Poland vs France_audio_audio_22k_mono.wav
+2025-10-29 11:31:03,264 - INFO - Loaded 10 segment analysis files
+2025-10-29 11:31:03,265 - INFO - Extracted 10 scene timestamps
+2025-10-29 11:31:04,161 - INFO - Completed video-38: 10/10 segments processed
+2025-10-29 11:31:04,164 - INFO - Directory structure validated for video-39
+2025-10-29 11:31:04,165 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-39/Nord Diamond & Hiro10 vs Los Crapulos I TOP 16  2vs2 Breaking  I The Legits Blast 2024/audio/Nord Diamond & Hiro10 vs Los Crapulos I TOP 16  2vs2 Breaking  I The Legits Blast 2024_audio_audio_22k_mono.wav
+2025-10-29 11:31:04,397 - INFO - Loaded 46 segment analysis files
+2025-10-29 11:31:04,398 - INFO - Extracted 46 scene timestamps
+2025-10-29 11:31:07,884 - INFO - Completed video-39: 46/46 segments processed
+2025-10-29 11:31:07,888 - INFO - Directory structure validated for video-4
+2025-10-29 11:31:07,889 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-4/CrashFest x The Notorious IBE 2024 _ HYPEST MOMENTS 😱🔥/audio/CrashFest x The Notorious IBE 2024 _ HYPEST MOMENTS 😱🔥_audio_audio_22k_mono.wav
+2025-10-29 11:31:08,032 - INFO - Loaded 44 segment analysis files
+2025-10-29 11:31:08,032 - INFO - Extracted 44 scene timestamps
+2025-10-29 11:31:11,496 - INFO - Completed video-4: 44/44 segments processed
+2025-10-29 11:31:11,500 - INFO - Directory structure validated for video-40
+2025-10-29 11:31:11,502 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-40/Outbreak Europe 2017 _ 2vs2 Kids Top 8 _ Grom & Shastyrock vs Raptor & Bars/audio/Outbreak Europe 2017 _ 2vs2 Kids Top 8 _ Grom & Shastyrock vs Raptor & Bars_audio_audio_22k_mono.wav
+2025-10-29 11:31:11,607 - INFO - Loaded 7 segment analysis files
+2025-10-29 11:31:11,608 - INFO - Extracted 7 scene timestamps
+2025-10-29 11:31:12,179 - INFO - Completed video-40: 7/7 segments processed
+2025-10-29 11:31:12,182 - INFO - Directory structure validated for video-41
+2025-10-29 11:31:12,183 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-41/Chris vs Yuina I Top16 1vs1 B-Girl I The Legits Blast 2025/audio/Chris vs Yuina I Top16 1vs1 B-Girl I The Legits Blast 2025_audio_audio_22k_mono.wav
+2025-10-29 11:31:12,281 - INFO - Loaded 21 segment analysis files
+2025-10-29 11:31:12,281 - INFO - Extracted 21 scene timestamps
+2025-10-29 11:31:13,978 - INFO - Completed video-41: 21/21 segments processed
+2025-10-29 11:31:13,981 - INFO - Directory structure validated for video-42
+2025-10-29 11:31:13,982 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-42/Green Panda vs Xo Crew I 5vs5 Out For Fame Europe Semi Final I The Legits Blast 2025/audio/Green Panda vs Xo Crew I 5vs5 Out For Fame Europe Semi Final I The Legits Blast 2025_audio_audio_22k_mono.wav
+2025-10-29 11:31:14,138 - INFO - Loaded 24 segment analysis files
+2025-10-29 11:31:14,138 - INFO - Extracted 24 scene timestamps
+2025-10-29 11:31:16,114 - INFO - Completed video-42: 24/24 segments processed
+2025-10-29 11:31:16,120 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-43/[rocking finals] Yan The Shrimp vs Charlie Chill-Out __ .stance __ FREESTYLE SESSION 2018/analysis
+2025-10-29 11:31:16,124 - INFO - Directory structure validated for video-44
+2025-10-29 11:31:16,125 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-44/The Bboy Factory Vs  Mi Chantli - Top 8 (Student_Teacher Battle)/audio/The Bboy Factory Vs  Mi Chantli - Top 8 (Student_Teacher Battle)_audio_audio_22k_mono.wav
+2025-10-29 11:31:16,234 - INFO - Loaded 9 segment analysis files
+2025-10-29 11:31:16,234 - INFO - Extracted 9 scene timestamps
+2025-10-29 11:31:16,996 - INFO - Completed video-44: 9/9 segments processed
+2025-10-29 11:31:16,999 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-45/Swap vs Tuan [Semi] The People’s Champ Vol.  2 2023 _ 1v1 Invite/analysis
+2025-10-29 11:31:17,003 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-46/Opatow Flavours (Marson, FreshRob) vs Pentifull (Cure, Mates) _ Bielawa BBoy King 2016/analysis
+2025-10-29 11:31:17,007 - INFO - Directory structure validated for video-47
+2025-10-29 11:31:17,010 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-47/Bboy Robb Recap _ Groove Session 2025/audio/Bboy Robb Recap _ Groove Session 2025_audio_audio_22k_mono.wav
+2025-10-29 11:31:17,140 - INFO - Loaded 15 segment analysis files
+2025-10-29 11:31:17,141 - INFO - Extracted 15 scene timestamps
+2025-10-29 11:31:18,349 - INFO - Completed video-47: 15/15 segments processed
+2025-10-29 11:31:18,355 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-48/COSMOS COLLECTIVE VS ADIS, STELS & MESKORN _ BREAKING _ TOP 16 _ BETELNEJ BETL 24/analysis
+2025-10-29 11:31:18,359 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-49/Red Bull BC One All Stars VS Jinjo _ FINAL _ FUJIFILM instax™ Undisputed Masters World Final/analysis
+2025-10-29 11:31:18,363 - INFO - Directory structure validated for video-5
+2025-10-29 11:31:18,365 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-5/CrashFest x The Notorious IBE 2025 _ HYPEST MOMENTS 😱🔥/audio/CrashFest x The Notorious IBE 2025 _ HYPEST MOMENTS 😱🔥_audio_audio_22k_mono.wav
+2025-10-29 11:31:18,479 - INFO - Loaded 23 segment analysis files
+2025-10-29 11:31:18,479 - INFO - Extracted 23 scene timestamps
+2025-10-29 11:31:20,352 - INFO - Completed video-5: 23/23 segments processed
+2025-10-29 11:31:20,355 - INFO - Directory structure validated for video-50
+2025-10-29 11:31:20,357 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-50/Tiger & Gekkon vs Formless Corps (Alvin & Grom) [final] __ stance x DPC JAM 2025/audio/Tiger & Gekkon vs Formless Corps (Alvin & Grom) [final] __ stance x DPC JAM 2025_audio_audio_22k_mono.wav
+2025-10-29 11:31:20,466 - INFO - Loaded 22 segment analysis files
+2025-10-29 11:31:20,466 - INFO - Extracted 22 scene timestamps
+2025-10-29 11:31:22,191 - INFO - Completed video-50: 22/22 segments processed
+2025-10-29 11:31:22,194 - INFO - Directory structure validated for video-51
+2025-10-29 11:31:22,195 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-51/Dopest footwork at Scream 2025. Musicality, smooth moves and funk!/audio/Dopest footwork at Scream 2025. Musicality, smooth moves and funk!_audio_audio_22k_mono.wav
+2025-10-29 11:31:22,281 - INFO - Loaded 2 segment analysis files
+2025-10-29 11:31:22,281 - INFO - Extracted 2 scene timestamps
+2025-10-29 11:31:22,474 - INFO - Completed video-51: 2/2 segments processed
+2025-10-29 11:31:22,479 - INFO - Directory structure validated for video-52
+2025-10-29 11:31:22,481 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-52/[SIDE-B] BBOY SO-TA vs BBOY KATSUYA _ DJ CAYO & DJ GERMM/audio/[SIDE-B] BBOY SO-TA vs BBOY KATSUYA _ DJ CAYO & DJ GERMM_audio_audio_22k_mono.wav
+2025-10-29 11:31:22,561 - INFO - Loaded 24 segment analysis files
+2025-10-29 11:31:22,562 - INFO - Extracted 24 scene timestamps
+2025-10-29 11:31:24,497 - INFO - Completed video-52: 24/24 segments processed
+2025-10-29 11:31:24,501 - INFO - Directory structure validated for video-53
+2025-10-29 11:31:24,505 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-53/[SIDE-B] BBOY AISATSU vs BBOY GEN ROC _ DJ CAYO & DJ GERMM/audio/[SIDE-B] BBOY AISATSU vs BBOY GEN ROC _ DJ CAYO & DJ GERMM_audio_audio_22k_mono.wav
+2025-10-29 11:31:24,594 - INFO - Loaded 22 segment analysis files
+2025-10-29 11:31:24,594 - INFO - Extracted 22 scene timestamps
+2025-10-29 11:31:26,392 - INFO - Completed video-53: 22/22 segments processed
+2025-10-29 11:31:26,395 - INFO - Directory structure validated for video-54
+2025-10-29 11:31:26,396 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-54/【FINAL】STYLE INVADERS vs BBP｜URBAN JUNGLE 2025｜FEworks/audio/【FINAL】STYLE INVADERS vs BBP｜URBAN JUNGLE 2025｜FEworks_audio_audio_22k_mono.wav
+2025-10-29 11:31:26,494 - INFO - Loaded 3 segment analysis files
+2025-10-29 11:31:26,494 - INFO - Extracted 3 scene timestamps
+2025-10-29 11:31:26,836 - INFO - Completed video-54: 3/3 segments processed
+2025-10-29 11:31:26,841 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-55/7-To-Smoke _ NTU Bboy Jam 2024/analysis
+2025-10-29 11:31:26,845 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-56/【Final B-BOY】TSUKKI vs Matt Action │ Red Bull BC One Cypher Japan 2024 Tokyo │ FEworks/analysis
+2025-10-29 11:31:26,849 - INFO - Directory structure validated for video-57
+2025-10-29 11:31:26,850 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-57/Tiger & Gekkon vs Formless Corps (Alvin & Grom) [final] __ stance x DPC JAM 2025/audio/Tiger & Gekkon vs Formless Corps (Alvin & Grom) [final] __ stance x DPC JAM 2025_audio_audio_22k_mono.wav
+2025-10-29 11:31:26,999 - INFO - Loaded 22 segment analysis files
+2025-10-29 11:31:26,999 - INFO - Extracted 22 scene timestamps
+2025-10-29 11:31:28,808 - INFO - Completed video-57: 22/22 segments processed
+2025-10-29 11:31:28,814 - INFO - Directory structure validated for video-58
+2025-10-29 11:31:28,816 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-58/Djibril VS Vibz [Breaking Semi] __ No Limits Battle x Stance/audio/Djibril VS Vibz [Breaking Semi] __ No Limits Battle x Stance_audio_audio_22k_mono.wav
+2025-10-29 11:31:28,904 - INFO - Loaded 2 segment analysis files
+2025-10-29 11:31:28,904 - INFO - Extracted 2 scene timestamps
+2025-10-29 11:31:29,122 - INFO - Completed video-58: 2/2 segments processed
+2025-10-29 11:31:29,125 - INFO - Directory structure validated for video-59
+2025-10-29 11:31:29,127 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-59/Vibz VS Poter [Breaking Final] __ No Limits Battle x Stance/audio/Vibz VS Poter [Breaking Final] __ No Limits Battle x Stance_audio_audio_22k_mono.wav
+2025-10-29 11:31:29,216 - INFO - Loaded 2 segment analysis files
+2025-10-29 11:31:29,217 - INFO - Extracted 2 scene timestamps
+2025-10-29 11:31:29,430 - INFO - Completed video-59: 2/2 segments processed
+2025-10-29 11:31:29,433 - INFO - Directory structure validated for video-6
+2025-10-29 11:31:29,434 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-6/TOP 10 Suicide Moves in Breakdance/audio/TOP 10 Suicide Moves in Breakdance_audio_audio_22k_mono.wav
+2025-10-29 11:31:29,676 - INFO - Loaded 9 segment analysis files
+2025-10-29 11:31:29,680 - INFO - Extracted 9 scene timestamps
+2025-10-29 11:31:30,408 - INFO - Completed video-6: 9/9 segments processed
+2025-10-29 11:31:30,411 - INFO - Directory structure validated for video-60
+2025-10-29 11:31:30,413 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-60/Poter VS Mexi [Top8] __ No Limits Battle x Stance/audio/Poter VS Mexi [Top8] __ No Limits Battle x Stance_audio_audio_22k_mono.wav
+2025-10-29 11:31:30,505 - INFO - Loaded 3 segment analysis files
+2025-10-29 11:31:30,505 - INFO - Extracted 3 scene timestamps
+2025-10-29 11:31:30,823 - INFO - Completed video-60: 3/3 segments processed
+2025-10-29 11:31:30,826 - ERROR - No segment rhythm analysis files found in: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-61/Seven to smoke next generation battle. Dopest rounds and other highlights. Sunshine Jam 2023/analysis
+2025-10-29 11:31:30,829 - INFO - Directory structure validated for video-62
+2025-10-29 11:31:30,830 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-62/Pocket vs Issei __ .stance __ Silverback x UDEF/audio/Pocket vs Issei __ .stance __ Silverback x UDEF_audio_audio_22k_mono.wav
+2025-10-29 11:31:30,929 - INFO - Loaded 7 segment analysis files
+2025-10-29 11:31:30,929 - INFO - Extracted 7 scene timestamps
+2025-10-29 11:31:31,487 - INFO - Completed video-62: 7/7 segments processed
+2025-10-29 11:31:31,495 - INFO - Directory structure validated for video-63
+2025-10-29 11:31:31,496 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-63/Domkey & Isaiah vs. Atsuki and Assassin _ Good Vibez _ Strife.TV/audio/Domkey & Isaiah vs. Atsuki and Assassin _ Good Vibez _ Strife.TV_audio_audio_22k_mono.wav
+2025-10-29 11:31:32,972 - INFO - Loaded 312 segment analysis files
+2025-10-29 11:31:32,973 - INFO - Extracted 312 scene timestamps
+2025-10-29 11:31:56,364 - INFO - Completed video-63: 312/312 segments processed
+2025-10-29 11:31:56,372 - INFO - Directory structure validated for video-64
+2025-10-29 11:31:56,374 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-64/NEGUIN vs KRISS __ .stance __ Red Bull DANCE YOUR STYLE WORLD FINALS 2019/audio/NEGUIN vs KRISS __ .stance __ Red Bull DANCE YOUR STYLE WORLD FINALS 2019_audio_audio_22k_mono.wav
+2025-10-29 11:31:56,487 - INFO - Loaded 13 segment analysis files
+2025-10-29 11:31:56,487 - INFO - Extracted 13 scene timestamps
+2025-10-29 11:31:57,514 - INFO - Completed video-64: 13/13 segments processed
+2025-10-29 11:31:57,517 - INFO - Directory structure validated for video-7
+2025-10-29 11:31:57,518 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-7/HARDER, BETTER, FASTER, STRONGER/audio/HARDER, BETTER, FASTER, STRONGER_audio_audio_22k_mono.wav
+2025-10-29 11:31:57,718 - INFO - Loaded 45 segment analysis files
+2025-10-29 11:31:57,719 - INFO - Extracted 45 scene timestamps
+2025-10-29 11:32:01,116 - INFO - Completed video-7: 45/45 segments processed
+2025-10-29 11:32:01,120 - INFO - Directory structure validated for video-8
+2025-10-29 11:32:01,122 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-8/Phil Wizard becomes the first B-Boy to win an Olympic gold medal _ Paris 2024 highlights/audio/Phil Wizard becomes the first B-Boy to win an Olympic gold medal _ Paris 2024 highlights_audio_audio_22k_mono.wav
+2025-10-29 11:32:01,601 - INFO - Loaded 46 segment analysis files
+2025-10-29 11:32:01,602 - INFO - Extracted 46 scene timestamps
+2025-10-29 11:32:05,121 - INFO - Completed video-8: 46/46 segments processed
+2025-10-29 11:32:05,126 - INFO - Directory structure validated for video-9
+2025-10-29 11:32:05,128 - INFO - Using source audio: /Volumes/Kai/1. PROJECTS/computer-vision/10-26-2025/video dataset/dataset_main/segments/video-9/This Battle ROCKED the World Stage _ B-Boy Hiro10 vs B-Boy Samuka _ Red Bull BC One World Final 2024/audio/This Battle ROCKED the World Stage _ B-Boy Hiro10 vs B-Boy Samuka _ Red Bull BC One World Final 2024_audio_audio_22k_mono.wav
+2025-10-29 11:32:05,309 - INFO - Loaded 37 segment analysis files
+2025-10-29 11:32:05,310 - INFO - Extracted 37 scene timestamps
+2025-10-29 11:32:08,153 - INFO - Completed video-9: 37/37 segments processed

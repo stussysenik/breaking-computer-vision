@@ -1,5 +1,5 @@
 # Video Processing Pipeline Dependencies
-# For computer vision preprocessing of breakdancing videos
+# For audio/video processing and beat tracking
 
 # Core video processing
 opencv-python>=4.5.0
