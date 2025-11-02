@@ -1,0 +1,120 @@
+## 1. Phase 1: Pose Estimation Implementation
+- [x] 1.1 Set up MMPose development environment with compatible versions
+  - [x] Install MMPose 1.3.2 with proper MMCV and PyTorch dependencies
+  - [x] Validate RTMW3D model availability and download capability
+  - [x] Test MMPoseInferencer initialization with 'human3d' alias
+- [x] 1.2 Create `run_perception.py` script for 3D pose extraction
+  - [x] Implement video input handling and validation
+  - [x] Configure MMPoseInferencer for 3D pose estimation
+  - [x] Implement lazy inference with generator pattern
+  - [x] Add error handling for unsupported formats and model failures
+- [x] 1.3 Implement pose data collation and saving
+  - [x] Parse MMPose output structure for 133 keypoints
+  - [x] Extract 3D coordinates for first detected person per frame
+  - [x] Collate all frames into single (N, 133, 3) NumPy array
+  - [x] Save output as `3d_pose_data.npy` with proper dtype (float32)
+- [x] 1.4 Add validation and testing
+  - [x] Validate output array shape and data integrity
+  - [x] Test with sample videos of varying lengths and resolutions
+  - [x] Add logging for processing time and memory usage
+  - [x] Create unit tests for pose extraction pipeline
+
+## 2. Phase 2: Biomechanics Engine Implementation
+- [x] 2.1 Create de Leva (1996) body segment mass model
+  - [x] Research and implement de Leva male segment mass percentages
+  - [x] Map 133 RTMW3D keypoints to body segments
+  - [x] Create mass_weights_vector of shape (133,) summing to 1.0
+  - [x] Validate mass distribution accuracy and conservation
+- [x] 2.2 Implement `PhysicsEngine.py` with core biomechanical functions
+  - [x] Create `calculate_com()` using np.average with mass weights
+  - [x] Implement `calculate_linear_velocity()` using np.gradient
+  - [x] Add `calculate_angular_velocity_rpm()` for shoulder plane tracking
+  - [x] Create `calculate_kinetic_metrics()` for KE and momentum
+- [x] 2.3 Ensure vectorized performance optimization
+  - [x] Verify all operations use NumPy vectorization (no Python loops)
+  - [x] Optimize memory usage with appropriate data types
+  - [x] Profile performance on large pose datasets
+  - [x] Add benchmarks comparing vectorized vs loop-based implementations
+- [x] 2.4 Add comprehensive testing
+  - [x] Create test pose data with known physics properties
+  - [x] Validate COM calculations against known results
+  - [x] Test velocity calculations with synthetic motion data
+  - [x] Verify energy and momentum conservation principles
+
+## 3. Phase 3: Visualization Engine Implementation
+- [x] 3.1 Implement 3D-to-2D camera projection system
+  - [x] Create `create_camera_parameters()` with estimation heuristics
+  - [x] Implement `project_points()` using cv2.projectPoints
+  - [x] Test projection accuracy with known 3D points
+  - [x] Add configurable camera parameters for different video setups
+- [x] 3.2 Create balance visualization system
+  - [x] Implement base of support detection from contact points
+  - [x] Create polygon drawing with semi-transparent filling
+  - [x] Add COM projection and stability testing (point-in-polygon)
+  - [x] Implement instability vector visualization for unstable positions
+- [x] 3.3 Implement rotation dashboard
+  - [x] Create RPM text overlay with dynamic positioning
+  - [x] Implement body axis calculation and projection
+  - [x] Add dual-line visualization (actual vs ideal axis)
+  - [x] Handle edge cases for missing or invalid pose data
+- [x] 3.4 Build kinetic chain visualization
+  - [x] Create energy-to-color and thickness mapping functions
+  - [x] Implement bone connection drawing with dynamic styling
+  - [x] Add momentum vector visualization for key joints
+  - [x] Create arrow drawing with proper scaling and coloring
+- [x] 3.5 Create main `run.py` orchestration script
+  - [x] Implement video frame iteration with synchronization
+  - [x] Load and synchronize all physics data arrays
+  - [x] Coordinate all visualization calls per frame
+  - [x] Handle video encoding with H.264 codec and proper parameters
+
+## 4. Integration and Infrastructure
+- [x] 4.1 Extend existing video processing pipeline
+  - [x] Integrate CV pipeline with existing audio/segmentation infrastructure
+  - [x] Add new pipeline entry points for computer vision workflows
+  - [x] Extend progress tracking system for CV processing stages
+  - [x] Update logging system for CV-specific metrics and errors
+- [x] 4.2 Create configuration and setup system
+  - [x] Add MMPose and CV dependencies to requirements.txt
+  - [x] Update setup_environment.py for CV pipeline requirements
+  - [x] Create configuration files for model paths and parameters
+  - [x] Add environment validation for GPU availability and dependencies
+- [x] 4.3 Add comprehensive error handling
+  - [x] Implement graceful fallbacks for model loading failures
+  - [x] Add validation for input video formats and specifications
+  - [x] Create helpful error messages for common setup issues
+  - [x] Add retry logic for network-dependent model downloads
+
+## 5. Testing and Validation
+- [ ] 5.1 Create end-to-end integration tests
+  - [ ] Test complete pipeline with sample breakdancing videos
+  - [ ] Validate output video quality and visualization accuracy
+  - [ ] Test with various video lengths, resolutions, and frame rates
+  - [ ] Verify memory usage stays within reasonable limits
+- [ ] 5.2 Performance benchmarking
+  - [ ] Profile processing time for each pipeline phase
+  - [ ] Measure memory usage scaling with video length
+  - [ ] Test GPU acceleration benefits where applicable
+  - [ ] Create performance regression tests
+- [ ] 5.3 Documentation and examples
+  - [ ] Create usage documentation with command-line examples
+  - [ ] Add sample input/output videos for validation
+  - [ ] Document configuration options and troubleshooting
+  - [ ] Create quick-start guide for new users
+
+## 6. Final Validation and Deployment
+- [ ] 6.1 Validate scientific accuracy
+  - [ ] Cross-check biomechanical calculations against literature values
+  - [ ] Validate pose estimation accuracy on sample frames
+  - [ ] Confirm visualization fidelity to underlying physics
+  - [ ] Get expert review on biomechanical implementation
+- [ ] 6.2 Production readiness
+  - [ ] Test on diverse dance styles and body types
+  - [ ] Validate robustness to lighting and background variations
+  - [ ] Ensure consistent output format across different inputs
+  - [ ] Create deployment checklist and validation procedures
+- [ ] 6.3 Documentation completion
+  - [ ] Finalize API documentation for all modules
+  - [ ] Create user guide with troubleshooting section
+  - [ ] Document limitations and known issues
+  - [ ] Prepare research methodology documentation
