@@ -1,0 +1,2 @@
+- yesterday I was battling with trying to figure remote SSH, WSL (doesn't work on Windows VM - Shadow PC limitation) + Docker (I did learned about dev containers too). this took away a long time
+- additionally "nothing" works on Windows like in Unix/MacOS the installation process is little bit more complicated mostly because you need to update the PATH manually (user's system environments). this is done automatically on MacOS
