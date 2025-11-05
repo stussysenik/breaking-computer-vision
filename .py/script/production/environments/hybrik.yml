@@ -1,0 +1,30 @@
+name: hybrik
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pytorch=2.4.0
+  - torchvision=0.19.0
+  - torchaudio=2.4.0
+  - pytorch-cuda=12.1
+  - pip
+  - cmake>=3.20
+  - ninja
+  - pybind11
+  - cython
+  - pip:
+    - opencv-python
+    - numpy
+    - matplotlib
+    - Pillow
+    - tqdm
+    - chumpy
+    - open3d
+    - trimesh
+    - smplx
+    - pycocotools-windows
+    - git+https://github.com/facebookresearch/pytorch3d.git
+    - --find-links https://download.pytorch.org/whl/torch_stable.html
