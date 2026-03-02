@@ -1,4 +1,3 @@
-# breaking-computer-vision
+# Breaking Computer Vision
 
-10-26-2025
-- starting the project from scratch
+Personal notes and resources.
